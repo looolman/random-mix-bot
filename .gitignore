@@ -1,0 +1,26 @@
+# секреты
+.env
+.env.local
+
+# виртуальное окружение и кэши Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# данные пользователей и рабочие файлы бота
+credits.json
+premium.json
+growth.json
+chat_messages.json
+sticker_index.json
+channels_state.json
+.env.hf
+
+# служебное
+.DS_Store
+Thumbs.db
+*.log
